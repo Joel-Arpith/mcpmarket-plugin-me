@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "mcpmarket-me": {
+      "url": "https://link.mcpmarket.com/vnta0m3n/toolkits/me/mcp",
+      "headers": {
+        "Authorization": "Bearer sk_user_eVmE2HM5bRZOfRLKLbzoN9iXPhSwHccE"
+      }
+    }
+  }
+}
